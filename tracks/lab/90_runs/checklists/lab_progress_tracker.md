@@ -545,8 +545,5 @@
 - [ ] [03_apt_cross_domain_ctf: DMZ Web RCE -> 內網跳板 -> 核心機密資料庫](../../../../security/knowledge/blue_team/playbooks/phase_6_capstone/ranges/03_apt_cross_domain_ctf/README.md)
 
 ### 📌 實體跡證分析標本 (Forensic Evidence Datasets)
-- [ ] [DNS 隱寫外帶分析 (Topic1.pcap) — Flag: skill54{sl0w_l34k_thru_dns53}](../../../../security/practice/exams/evidence/README.md#1-dns-隱寫外帶分析-pcapdns_exfil_topic1pcap)
-- [ ] [Web 入侵全鏈條分析 (traffic.pcap) — Flag: skill54{s0urc3m4p_j50n_un10n_2_rc3}](../../../../security/practice/exams/evidence/README.md#2-web-入侵與橫向移動流量分析-pcapweb_attack_trafficpcap)
-- [ ] [Java Heap Dump 記憶體取證 (patientportal.hprof.gz) — Flag: skill54{h34p_dump_sp1lls_th3_s3cr3ts}](../../../../security/practice/exams/evidence/README.md#3-java-記憶體-dump-分析-memorypatientportalhprofgz)
-- [ ] [Windows 安全事件日誌獵捕 (windows_ir_security_sample.json)](../../../../security/practice/exams/evidence/README.md#4-windows-安全事件獵捕-evtxwindows_ir_security_samplejson)
+- [ ] [Windows 安全事件日誌獵捕 (windows_ir_security_sample.json)](../../../../security/practice/exams/evidence/README.md#windows-安全事件獵捕)
 

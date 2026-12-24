@@ -3,7 +3,7 @@
 > **建立宗旨**：  
 > 本專題目錄專為參賽隊伍在最後衝刺期（Day 27 ～ Day 30）打造。  
 > 徹底告別「只有 Flag 卻沒題目」、「還要自己編 PCAP 或自架環境才能解題」的困擾！  
-> 本目錄將**客觀知識題**與**實體真題演練**完全獨立成「**試卷題本**」與「**解答解析手冊**」，並將所有網路封包截圖/文字流、取證日誌、十六進位特徵直接印刷於題本中，隊員可隨時離線模擬實戰測驗！
+> 本目錄將**客觀知識題**與**實體情境演練**完全獨立成「**試卷題本**」與「**解答解析手冊**」，並將所有網路封包截圖/文字流、取證日誌、十六進位特徵直接印刷於題本中，隊員可隨時離線模擬實戰測驗！
 
 ---
 
@@ -14,8 +14,8 @@
 | **00** | [README.md](README.md) | 全程指南 | 測驗指引、各科配分權重、自評成績表與團隊作戰策略 | - |
 | **01** | [mock_exam_a_100q_questions.md](mock_exam_a_100q_questions.md) | Day 27 | **客觀選擇題試卷**（純題本，無答案）。精選 100 道單選題，涵蓋 7 大核心資安領域，附標準答題卡 | 90 分鐘 |
 | **02** | [mock_exam_a_100q_solutions.md](mock_exam_a_100q_solutions.md) | Day 28 | **A卷標準答案與逐題精闢解析**。包含標準答案速查表、正解依據、誘答干擾項辨析、必背知識點 | 自評 60 分鐘 |
-| **03** | [mock_exam_b_lab_questions.md](mock_exam_b_lab_questions.md) | Day 29 | **實體競賽真題演練題本**（純題本，無答案）。完整收錄 IR 事件應變 (23題)、系統安全加固 (28題)、CTF I 隱寫封包取證 (30題)、CTF II 實戰靶機 (12題)。**所有日誌片段、DNS序列、HTTP封包截圖已內嵌**，看題即可推演！ | 180 分鐘 |
-| **04** | [mock_exam_b_lab_solutions.md](mock_exam_b_lab_solutions.md) | Day 29-30 | **B卷官方解答與操作還原手冊**。包含全題目 Flag、Wireshark 過濾表達式、Volatility 指令、Python 解碼腳本與思路復盤 | 覆盤 90 分鐘 |
+| **03** | [mock_exam_b_lab_questions.md](mock_exam_b_lab_questions.md) | Day 29 | **實體情境演練題本**（純題本，無答案）。完整收錄 IR 事件應變 (23題)、系統安全加固 (28題)、CTF I 隱寫封包取證 (30題)、CTF II 實戰靶機 (12題)。**所有日誌片段、DNS序列、HTTP封包截圖已內嵌**，看題即可推演！ | 180 分鐘 |
+| **04** | [mock_exam_b_lab_solutions.md](mock_exam_b_lab_solutions.md) | Day 29-30 | **B卷參考解答與操作還原手冊**。包含全題目 Flag、Wireshark 過濾表達式、Volatility 指令、Python 解碼腳本與思路復盤 | 覆盤 90 分鐘 |
 | **05** | [high_frequency_flashcards.md](high_frequency_flashcards.md) | Day 30 | **考前口試抽測速記卡**。針對三人隊伍的角色分工（組長/總架構、Web/密碼專員、系統/取證/逆向專員）設計的快問快答與衝刺清單 | 60 分鐘 |
 | **06** | [cheatsheets/](cheatsheets/README.md) | 隨時查閱 | **考前核心速查手冊專區**。包含資安檢定核心名詞對照表、網路安全實務命令 (`nmap`/`wireshark`/`iptables`) 速查表 | 隨時複習 |
 
@@ -32,7 +32,7 @@ gantt
     section Day 28
     A卷 訂正檢討 + 錯題深度覆盤 (90m)     :2026-09-02, 1d
     section Day 29
-    B卷 實體真題無環境推演測驗 (180m)     :2026-09-03, 1d
+    B卷 實體情境無環境推演測驗 (180m)     :2026-09-03, 1d
     B卷 答案核對 + 實戰思路校正 (90m)     :2026-09-03, 1d
     section Day 30
     三人包幹速記卡口測 + 最終心態穩定 (60m) :2026-09-04, 1d
@@ -54,7 +54,7 @@ gantt
   - **隊員 A（Web & 密碼）**：主攻 CTF I 的 Web 與加密題型。
   - **隊員 B（系統 & 網路）**：主攻 IR 事件應變與 Hardening 加固策略題。
   - **隊員 C（鑑識 & 封包）**：主攻 CTF I 的 DNS/PCAP 封包隱寫與 CTF II 取證題。
-- **覆盤校正**：對照 `mock_exam_b_lab_solutions.md`，確認每位隊員的推導思路與官方標準解答是否一致。
+- **覆盤校正**：對照 `mock_exam_b_lab_solutions.md`，確認每位隊員的推導思路與參考解答是否一致。
 
 ### 4. Day 30：三人包幹口測與考前速記檢定
 - 使用 `high_frequency_flashcards.md` 進行面對面互相抽考，每人輪流回答 10 題核心考點（如常見端口、Event ID、SQLi 語法、Wireshark 過濾器），檢視瞬時反應速度。

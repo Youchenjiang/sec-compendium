@@ -39,7 +39,7 @@
   - ****Day 7****: 🎯 Wireshark 基礎界面、網路介面選擇與網卡混雜模式捕獲
     🧪 **指定練習/講義**: [Root-Me: Network HTTP Headers](https://www.root-me.org/en/Challenges/Network/HTTP-headers)  ｜ ＋ picoCTF: Wireshark doo dooo do doo... ｜ 💡 **帶練指引**: 演示 Wireshark `http.request.method==POST` 顯示過濾語法
   - ****Day 8****: 🎯 Wireshark 顯示過濾語法 (`ip.addr`) 與 HTTP 追蹤流分析
-    🧪 **指定練習/講義**: 分析流量 `SQLInjection.pcapng` 封包（或使用 [`security/practice/exams/evidence/`](../../../security/practice/exams/evidence/README.md) 提供之實戰流量）  ｜ ＋ picoCTF: Trivial Flag Transfer Protocol ｜ 💡 **帶練指引**: 指導學員配置 Burp 代理 127.0.0.1:8080 並示範 Repeater 抓包重放
+    🧪 **指定練習/講義**: 分析流量 `SQLInjection.pcapng` 封包  ｜ ＋ picoCTF: Trivial Flag Transfer Protocol ｜ 💡 **帶練指引**: 指導學員配置 Burp 代理 127.0.0.1:8080 並示範 Repeater 抓包重放
 
 ### ⚔️ **Run 5 (Day 9-10): 任意檔案上傳與 Webshell 木馬權維**
 - 🔗 **CyLab / 線上專題**: [PortSwigger File Upload](https://portswigger.net/web-security/file-upload)

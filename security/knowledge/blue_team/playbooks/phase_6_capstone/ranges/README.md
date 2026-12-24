@@ -56,7 +56,4 @@ docker compose down -v
 若您的硬體環境不便運行 Docker，可直接造訪離線鑑識標本庫：  
 👉 **[`../../../../../practice/exams/evidence/README.md`](../../../../../practice/exams/evidence/README.md)**  
 內含：
-- `pcap/dns_exfil_Topic1.pcap`（DNS 隱寫外帶分析）
-- `pcap/web_attack_traffic.pcap`（Web 入侵與橫向移動分析）
-- `memory/patientportal.hprof.gz`（Java Heap Dump 記憶體取證）
 - `evtx/windows_ir_security_sample.json`（Windows 安全事件日誌）
