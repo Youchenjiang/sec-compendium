@@ -17,8 +17,8 @@
   - PR-Agent AI 審查暫停中（SiliconFlow 餘額不足）；儲值後把 `.github/workflows/pr_agent.yml` 的 `false && ` 拿掉即恢復。
   - `ctfd-platform` worktree 仍掛在本 repo 下；CTFd 工作改由 clone 私人倉庫 `sec-ctfd-platform` 進行後再移除此 worktree。
   - 本機 `backup/*`、`docs/golden-shield-sprint-materials`、`chore/ctfd-archive-and-practice` 等舊分支歷史仍含 dump，絕不可推上公開倉庫。
-- **金盾獎初賽隊員 A（蔣）衝刺專案**：
-  - 確立專屬目錄：`tracks/lab/golden_shield_sprint/member_a/`（含專屬手冊 `README.md`、三位一體推進表 `SPRINT_PLAN_7DAYS.md`、30 篇實戰 Playbook）。
+- **金盾獎初賽隊員 A 衝刺專案**：
+  - 確立專屬目錄：`tracks/lab/golden_shield_sprint/member_a/`（教材索引 `README.md` 與 30 篇實戰 Playbook；隊伍分工、7 天計畫與賽後複盤已移到私有倉庫）。
   - **確立隊員 A「6 大核心作戰單元」體系**：
     - 單元一：Web 伺服器端核心注入 (SQLi / OS 命令注入 / SSTI)
     - 單元二：Web 前端與跨站信任邊界 (XSS / CSRF / CORS / Cookie 旗標)
