@@ -1,7 +1,6 @@
 # 🏆 模組 03：技能競賽真題與模擬考題精選
 
 > **資料來源**：
-> - 全國技能競賽/金盾獎實戰真題：[`tracks/lab/golden_shield_sprint/exam_analysis_manual.md`](../../../tracks/lab/golden_shield_sprint/exam_analysis_manual.md)
 > - 模擬考實戰 B 卷：[`security/practice/exams/mock_exam_b_lab_questions.md`](../exams/mock_exam_b_lab_questions.md)
 > - 模擬考 A 卷：[`security/practice/exams/mock_exam_a_100q_questions.md`](../exams/mock_exam_a_100q_questions.md)
 > - 藍隊實戰手冊 06.1：[`06.1_wireshark_tcp_handshake.md`](../../knowledge/blue_team/playbooks/phase_0_foundation/06.1_wireshark_tcp_handshake.md)

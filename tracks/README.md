@@ -13,7 +13,6 @@
   - 攻防教室創建選題指南：[cylab_classroom_setup_guide.md](lab/90_runs/cylab_classroom_setup_guide.md)
 - **金盾獎 30 天衝刺方案 ([lab/golden_shield_sprint/](lab/golden_shield_sprint/))**：
   - 衝刺藍圖：[30days_sprint_roadmap.md](lab/golden_shield_sprint/30days_sprint_roadmap.md)
-  - 歷屆試題深度剖析：[exam_analysis_manual.md](lab/golden_shield_sprint/exam_analysis_manual.md)
 - **HITCON Cyber Range 藍隊出征 ([lab/hitcon_range/](lab/hitcon_range/))**：
   - 演練路線圖：[cyber_range_blue_team_roadmap.md](lab/hitcon_range/cyber_range_blue_team_roadmap.md)
   - 實戰案例庫：[wargame_case_study/](lab/hitcon_range/wargame_case_study/README.md)
