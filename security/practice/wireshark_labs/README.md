@@ -15,7 +15,7 @@
 | **⭐ 專屬路線** | **100% 免費雙平台通關路徑** | CyLab (9 題) + Root-Me (28 題) 6 階段完整進階 | [CYLAB_ROOTME_LEARNING_PATH.md](./CYLAB_ROOTME_LEARNING_PATH.md) |
 | **01** | **CTF 初中階實戰精選** | picoCTF / CMU CyLab 官方精選 9 道題 | [01_picoctf_cylab_challenges.md](./01_picoctf_cylab_challenges.md) |
 | **02** | **通訊協定與進階鑑識挑戰** | Root-Me 官方 Network（22+ 題）& Forensic（8 題） | [02_rootme_network_and_forensics.md](./02_rootme_network_and_forensics.md) |
-| **03** | **技能競賽真題與模擬考題** | 全國技能競賽/金盾獎真題（Topic1/traffic）+ 模考 A/B 卷 | [03_competition_and_exam_questions.md](./03_competition_and_exam_questions.md) |
+| **03** | **模擬考題精選** | 模考 A/B 卷與手冊 06.1 演練題 | [03_competition_and_exam_questions.md](./03_competition_and_exam_questions.md) |
 | **04** | **國際藍隊與在線房間靶場** | CyberDefenders 7 大 PCAP 靶場 + TryHackMe 5 大房間 + MTA | [04_cyberdefenders_and_tryhackme.md](./04_cyberdefenders_and_tryhackme.md) |
 | **05** | **過濾語法與 Tshark 指令速查** | 常用 Display Filters、Capture Filters 與 Tshark 腳本化指令 | [05_wireshark_cheatsheet_and_filters.md](./05_wireshark_cheatsheet_and_filters.md) |
 
@@ -37,10 +37,10 @@
 [Level 3: 進階解密、密鑰與隱蔽通道]
   ├── 01 picoCTF: WebNet0 / WebNet1 (載入私鑰解密 TLS) & shark on wire 2 (Port 隱蔽通道)
   ├── 02 Root-Me: NTLM, Kerberos, WPA2/WPA3, DNS / ICMP Exfiltration
-  └── 03 技能競賽真題: Topic1.pcap (DNS 隱蔽通道資料外洩)
+  └── 03 模擬考 B 卷: 第 52~59 題 (DNS 隱蔽通道資料外洩)
         ▼
 [Level 4: 企業攻擊鏈還原與威脅獵捕 (APT & C2)]
-  ├── 03 技能競賽真題: traffic.pcap (SQLi ➔ RCE Web 攻擊鏈還原)
+  ├── 03 模擬考 B 卷: 第 60~62 題 (SQL 注入流量分析)
   ├── 04 CyberDefenders: PacketMaze, WireDive, DanaBot, Lockdown
   └── 02 Root-Me Forensic: Command & Control 2~6, C2 Mythic
 ```

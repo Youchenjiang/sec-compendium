@@ -1,13 +1,11 @@
-# 全真模擬測驗 B 卷：全國技能競賽 & 金盾獎 實體真題演練題本（純題目卷）
+# 全真模擬測驗 B 卷：實體情境演練題本（純題目卷）
 
 > **考生注意事項**：  
-> 1. 本試卷為**實體情境推演題本**，題目改編自全國技能競賽（Cyber Security）與金盾獎資安競賽之歷屆真實實體機台試題。  
+> 1. 本試卷為**實體情境推演題本**，題型參考資安技能競賽，情境資料為演練用途編寫。  
 > 2. **雙軌支援（實體環境＋紙上推演）**：
 >    - **紙上速查**：所有鑑識記憶體輸出、事件日誌、DNS 隱寫查詢字串、HTTP 攻擊封包均已原汁原味印製於各題情境中。
->    - **實體揮刀**：本卷所有標本已同步納入專案實體資料庫，可直接使用以下標本實作分析：
+>    - **實體揮刀**：以下標本可在本機實作；封包與記憶體題只提供紙上資料：
 >      - 實體日誌：[`windows_ir_security_sample.json`](evidence/evtx/windows_ir_security_sample.json)
->      - 實體流量：[`dns_exfil_Topic1.pcap`](evidence/pcap/dns_exfil_Topic1.pcap)、[`web_attack_traffic.pcap`](evidence/pcap/web_attack_traffic.pcap)
->      - 實體記憶體：[`patientportal.hprof.gz`](evidence/memory/patientportal.hprof.gz)
 >      - 實體靶場：[`01_atomic_purple_range`](../../knowledge/blue_team/playbooks/phase_6_capstone/ranges/01_atomic_purple_range/README.md)、[`02_splunk_bots_range`](../../knowledge/blue_team/playbooks/phase_6_capstone/ranges/02_splunk_bots_range/README.md)、[`03_apt_cross_domain_ctf`](../../knowledge/blue_team/playbooks/phase_6_capstone/ranges/03_apt_cross_domain_ctf/README.md)
 > 3. 測驗時間：**180 分鐘**（3 小時）。請考生依據題目給定的客觀證據進行推理分析，並於作答區填入具體數值、路徑、指令或 Flag。
 
@@ -207,64 +205,59 @@ Offset          Proto  LocalAddr           LocalPort  ForeignAddr         Foreig
 
 ### 【情境背景說明】
 鑑識團隊從企業周界防火牆抓取了兩份關鍵封包：
-1. `Topic1.pcap`：監控到內部主機 `192.168.10.5` 正在向外部 DNS 伺服器發送大量異常的高頻子域名查詢。
-2. `traffic.pcap`：外部黑客正對內網 Web 靶機發動多階段注入滲透與檔案上傳。  
+1. `dns_tunnel.pcap`：監控到內部主機 `192.168.10.5` 正在向外部 DNS 伺服器發送大量異常的高頻子域名查詢。
+2. `web_attack.pcap`：外部黑客正對內網 Web 靶機發動多階段注入滲透與檔案上傳。  
 考生無須自行解析封包，關鍵協議流量、DNS 序列與 HTTP 請求內容已完整轉錄如下。
 
-#### 【證據 E：Topic1.pcap 之 DNS 異常查詢序列節錄】
+#### 【證據 E：dns_tunnel.pcap 之 DNS 異常查詢序列節錄】
 內部主機向 DNS 伺服器發起之標準查詢請求（A 記錄）：
 ```text
 查詢序號  時間戳             查詢類型  查詢子網域名稱 (Query Name)
-#0001    02:14:01.102       A        s000.NVYWK4ROEB2GQZJAM5SW23DF.tunnel.exfil.org
-#0002    02:14:01.215       A        s001.MVSCA43FNRXWO2LOEB2GQZJA.tunnel.exfil.org
-#0003    02:14:01.320       A        s002.MZXXE33OEBRG64RAKNEU423I.tunnel.exfil.org
-#0004    02:14:01.442       A        s003.JBEUYTCYKNKVGVKFKNKVGVKE.tunnel.exfil.org
-#0005    02:14:01.558       A        s004.J5HVORKFKNKE6V2KKVKVGS2F.tunnel.exfil.org
+#0001    02:14:01.102       A        s000.NFSCY3TBNVSSYY3SMVSGS5C7MNQXEZBMOBUG63TFFRSW2YLJ.tunnel.exfil.example
+#0002    02:14:01.215       A        s001.NQFDCLDGNFXW4YJAJBQXE5BMGQYDAMBNGAYDAMBNGAYDAMBN.tunnel.exfil.example
+#0003    02:14:01.328       A        s002.GAYDAMJMGU2TKLJQGEYDCLDGNFXW4YKAMV4GC3LQNRSS4Y3P.tunnel.exfil.example
+#0004    02:14:01.441       A        s003.NUFDELDMMVXSAR3SMFXHILBUGAYDALJQGAYDALJQGAYDALJQ.tunnel.exfil.example
+#0005    02:14:01.554       A        s004.GAYDELBVGU2S2MBRGAZCY3DFN5AGK6DBNVYGYZJOMNXW2CRT.tunnel.exfil.example
 ...
-#0060    02:14:07.882       A        s059.MNUWO2LUEBTGS43IMVZGQ2LMN5.tunnel.exfil.org
-#0061    02:14:07.994       A        s060.UWW43VNNSSA5DVEB2GQZJAM5SW.tunnel.exfil.org
-#0062    02:14:08.105       A        s061.23DFEB2GQZJA.tunnel.exfil.org
+#0048    02:14:06.413       A        s047.M5XUAZLYMFWXA3DFFZRW63IKGI2CY7LJORQSAU3IMF3SYNBQ.tunnel.exfil.example
+#0049    02:14:06.526       A        s048.GAYC2MBQGAYC2MBQGAYC2MBQGI2CYNJVGUWTAMJSGQWHE2LU.tunnel.exfil.example
+#0050    02:14:06.639       A        s049.MFAGK6DBNVYGYZJOMNXW2CQ.tunnel.exfil.example
 ```
 
 #### 【證據 F：DNS 載荷還原與外洩客戶資料庫 (CSV 片段)】
-將上述 `s000` 到 `s061` 之子域名去除序號並依序拼接後，進行特定編碼解密，成功還原出攻擊者竊取之外洩 CSV 檔案：
+將上述 `s000` 到 `s049` 之子域名去除序號並依序拼接後，進行特定編碼解密，成功還原出攻擊者竊取之外洩 CSV 檔案：
 ```text
 [檔案名稱]: customers_export.csv
 [表頭結構]: id,name,credit_card,phone,email
 [資料行前 10 筆與最後筆摘錄]:
 id,name,credit_card,phone,email
-1,Samuel Edwards,4532-7890-1234-5678,555-0192,samuel@example.com
-2,Katherine Moore,5412-3456-7890-1234,555-0193,katherine@example.com
-3,Ian Lewis,3782-8224-6310-0051,555-0194,ian@example.com
-4,Lucas Hall,4024-0071-3321-9988,555-0195,lucas@example.com
-5,Liam Allen,6011-0012-3456-7890,555-0196,liam@example.com
-6,5teven Young,4556-1122-3344-5566,555-0197,steven@example.com
-7,4ndrew King,5200-8877-6655-4433,555-0198,andrew@example.com
-8,{ictor Wright,3528-0011-2233-4455,555-0199,victor@example.com
-9,Sophia Scott,4111-2222-3333-4444,555-0200,sophia@example.com
-10,Logan Green,5500-1111-2222-3333,555-0201,logan@example.com
-11,0liver Baker,3400-5555-6666-7777,555-0202,oliver@example.com
-12,William Adams,4000-1234-5678-9010,555-0203,william@example.com
-13,_ack Nelson,5100-9999-8888-7777,555-0204,jack@example.com
-14,Lucas Carter,4532-0000-1111-2222,555-0205,lucas_c@example.com
-15,3velyn Mitchell,3700-1122-3344-5566,555-0206,evelyn@example.com
-16,4lexander Perez,6011-9988-7766-5544,555-0207,alex@example.com
-17,Kevin Roberts,4024-5566-7788-9900,555-0208,kevin@example.com
-18,_athan Turner,5412-1111-2222-3333,555-0209,nathan@example.com
-19,Thomas Phillips,4556-7777-8888-9999,555-0210,thomas@example.com
-20,Henry Campbell,3528-9988-7766-5544,555-0211,henry@example.com
-21,Ryan Parker,4111-0000-9999-8888,555-0212,ryan@example.com
-22,Ulysses Evans,5500-3333-4444-5555,555-0213,ulysses@example.com
-23,_ane Edwards,3400-1111-2222-3333,555-0214,jane@example.com
-24,David Collins,4000-5555-6666-7777,555-0215,david@example.com
-25,Noah Stewart,5100-2222-3333-4444,555-0216,noah@example.com
-26,Sophia Sanchez,4532-9999-8888-7777,555-0217,sophia_s@example.com
-27,5amuel Morris,3700-4444-5555-6666,555-0218,samuel_m@example.com
-28,3mma Rogers,6011-1111-2222-3333,555-0219,emma@example.com
-29,}achary Reed,4024-8888-9999-0000,555-0220,zachary@example.com
+1,fiona Hart,4000-0000-0000-0001,555-0101,fiona@example.com
+2,leo Grant,4000-0000-0000-0002,555-0102,leo@example.com
+3,amber Cole,4000-0000-0000-0003,555-0103,amber@example.com
+4,gavin Reid,4000-0000-0000-0004,555-0104,gavin@example.com
+5,{oe Marsh,4000-0000-0000-0005,555-0105,zoe@example.com
+6,dylan Frost,4000-0000-0000-0006,555-0106,dylan@example.com
+7,nina Boyd,4000-0000-0000-0007,555-0107,nina@example.com
+8,simon Pike,4000-0000-0000-0008,555-0108,simon@example.com
+9,_ina Wolfe,4000-0000-0000-0009,555-0109,tina@example.com
+10,trevor Lane,4000-0000-0000-0010,555-0110,trevor@example.com
+11,4aron Webb,4000-0000-0000-0011,555-0111,aaron@example.com
+12,louis Kerr,4000-0000-0000-0012,555-0112,louis@example.com
+13,karen Dale,4000-0000-0000-0013,555-0113,karen@example.com
+14,sarah Finch,4000-0000-0000-0014,555-0114,sarah@example.com
+15,_eter Nash,4000-0000-0000-0015,555-0115,peter@example.com
+16,tobias Lund,4000-0000-0000-0016,555-0116,tobias@example.com
+17,0scar Bell,4000-0000-0000-0017,555-0117,oscar@example.com
+18,0live Snow,4000-0000-0000-0018,555-0118,olive@example.com
+19,_uinn Vance,4000-0000-0000-0019,555-0119,quinn@example.com
+20,mason Ford,4000-0000-0000-0020,555-0120,mason@example.com
+21,ursula Beck,4000-0000-0000-0021,555-0121,ursula@example.com
+22,clara Dunn,4000-0000-0000-0022,555-0122,clara@example.com
+23,hugo Stone,4000-0000-0000-0023,555-0123,hugo@example.com
+24,}ita Shaw,4000-0000-0000-0024,555-0124,rita@example.com
 ```
 
-#### 【證據 G：traffic.pcap 之 HTTP 攻擊流節錄】
+#### 【證據 G：web_attack.pcap 之 HTTP 攻擊流節錄】
 ```http
 GET /sqli/index.php?id=1%27%20UNION%20SELECT%201,table_name,3%20FROM%20information_schema.tables%20WHERE%20table_schema=database()--+ HTTP/1.1
 Host: target.internal.corp
@@ -293,7 +286,7 @@ Content-Type: text/html; charset=UTF-8
 
 ### 【實戰封包與隱寫問題 52 ~ 81】
 
-- **第 52 題**：根據【證據 E】，在 `Topic1.pcap` 中，DNS 外洩通道所查詢的頂層權威網域名稱（Domain）為何？  
+- **第 52 題**：根據【證據 E】，在 `dns_tunnel.pcap` 中，DNS 外洩通道所查詢的頂層權威網域名稱（Domain）為何？  
   【作答區】：____________________
 - **第 53 題**：根據【證據 E】，子域名最前端的 `s000`、`s001` 等字串其具體作用為何？  
   【作答區】：____________________
@@ -301,15 +294,15 @@ Content-Type: text/html; charset=UTF-8
   【作答區】：____________________
 - **第 55 題**：在 RFC 4648 規範中，Base32 編碼的填充字元（Padding）通常為何？  
   【作答區】：____________________
-- **第 56 題**：根據【證據 E】，從第一個外洩請求 `s000` 到最後一個 `s061`，攻擊者總共發送了多少個 DNS 查詢分片？  
+- **第 56 題**：根據【證據 E】，從第一個外洩請求 `s000` 到最後一個 `s049`，攻擊者總共發送了多少個 DNS 查詢分片？  
   【作答區】：____________________
 - **第 57 題**：根據【證據 F】，解碼還原後的檔案格式為何？該檔案的表頭欄位包含哪些？  
   【作答區】：檔案格式：____________，欄位：____________
 - **第 58 題**：根據【證據 F】，外洩資料中共有多少名客戶的敏感資料遭到外洩？  
   【作答區】：____________________
-- **第 59 題**：【隱寫密碼學考點】請仔細觀察【證據 F】中第 1 筆至第 29 筆客戶資料中 `name` 欄位的第一個字元（Vertical First Character）：  
-  `S, k, i, l, l, 5, 4, {, s, l, 0, w, _, l, 3, 4, k, _, t, h, r, u, _, d, n, s, 5, 3, }`  
-  請將這 29 個字元按垂直順序直接拼出隱藏在此外洩資料中的 Flag！  
+- **第 59 題**：【隱寫密碼學考點】請仔細觀察【證據 F】中第 1 筆至第 24 筆客戶資料中 `name` 欄位的第一個字元（Vertical First Character）：  
+  `f, l, a, g, {, d, n, s, _, t, 4, l, k, s, _, t, 0, 0, _, m, u, c, h, }`  
+  請將這 24 個字元按垂直順序直接拼出隱藏在此外洩資料中的 Flag！  
   【作答區（Flag）】：____________________
 - **第 60 題**：根據【證據 G】，攻擊者所使用的自動化注入工具名稱與版本號為何？  
   【作答區】：____________________
@@ -317,9 +310,9 @@ Content-Type: text/html; charset=UTF-8
   【作答區】：技術類型：____________，資料表名稱：____________
 - **第 62 題**：根據【證據 G】，攻擊者最終從 `ctf_flags` 資料表中提取出的 Flag 為何？  
   【作答區（Flag）】：____________________
-- **第 63 題**：若要在 Wireshark 中僅過濾顯示 `Topic1.pcap` 中所有的 DNS 查詢請求封包，應輸入何種顯示過濾表達式？  
+- **第 63 題**：若要在 Wireshark 中僅過濾顯示 `dns_tunnel.pcap` 中所有的 DNS 查詢請求封包，應輸入何種顯示過濾表達式？  
   【作答區】：____________________
-- **第 64 題**：若使用 `tshark` 命令列工具從 `Topic1.pcap` 中直接提取所有 DNS 查詢的主機名稱並導出至文字檔，應下達何種指令？  
+- **第 64 題**：若使用 `tshark` 命令列工具從 `dns_tunnel.pcap` 中直接提取所有 DNS 查詢的主機名稱並導出至文字檔，應下達何種指令？  
   【作答區】：____________________
 - **第 65 題**：在 HTTP 攻擊封包中，若攻擊者使用了 `load_file('/etc/passwd')`，該函數在 MySQL 中能夠成功執行的兩個必要系統變數條件為何？  
   【作答區】：____________________
@@ -464,7 +457,7 @@ print("[+] Cleanup complete.")
 
 ---
 
-## 考生實體真題作答卷 (Part 1 ~ Part 4 彙整表格)
+## 考生作答卷 (Part 1 ~ Part 4 彙整表格)
 
 | 題號 | 考生作答內容 | 題號 | 考生作答內容 |
 | :---: | :--- | :---: | :--- |
