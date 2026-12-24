@@ -29,8 +29,7 @@ tracks/lab/
 │
 ├── golden_shield_sprint/          # 🛡️【教育部資安金盾獎 30 天極速衝刺】
 │   ├── README.md                  # 金盾獎衝刺專案總覽
-│   ├── 30days_sprint_roadmap.md   # 30 天極速衝刺課表 (3 人小隊角色包幹與每日實戰)
-│   └── exam_analysis_manual.md    # 歷屆試題深度剖析與官方命題大綱對照手冊
+│   └── 30days_sprint_roadmap.md   # 30 天極速衝刺課表 (3 人小隊角色包幹與每日實戰)
 │
 └── hitcon_range/                  # 🏟️【HITCON 藍隊 Cyber Range 實戰攻防特訓】
     ├── README.md                  # Cyber Range 藍隊演練總覽

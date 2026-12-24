@@ -10,7 +10,6 @@
 | 文檔名稱 | 檔案連結 | 核心用途與規格 |
 | :--- | :--- | :--- |
 | **金盾獎 30 天極速衝刺課表 (v2.1)** | [`30days_sprint_roadmap.md`](30days_sprint_roadmap.md) | 15 個 Run 逐日完整規劃、3 人小隊主修領域包幹分工、聚會三部曲（亮點展示 ➔ 限時情境模擬對戰 ➔ 盲點檢討） |
-| **歷屆試題深度剖析手冊** | [`exam_analysis_manual.md`](exam_analysis_manual.md) | 金盾獎初賽單選真題與技能競賽網路安全職類試題解構、易混淆考點防陷阱分析 |
 | **Web、Android 與通識教材（隊員 A 範圍）** | [`member_a/README.md`](member_a/README.md) | 30 篇教學筆記、速查表與自編模擬卷 |
 | **Pwn、Reverse 教材（隊員 B 範圍）** | [`member_b/CHEATSHEET_1PAGE.md`](member_b/CHEATSHEET_1PAGE.md) | 速查表，另有[考前整理版](member_b/考前整理版.md)與[自編模擬卷](member_b/exams/FINAL_SPRINT_MASTER.md) |
 | **Forensic、Crypto 教材（隊員 C 範圍）** | [`member_c/考前整理版.md`](member_c/考前整理版.md) | 考前速記整理 |
