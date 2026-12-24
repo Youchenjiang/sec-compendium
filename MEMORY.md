@@ -12,6 +12,7 @@
 ---
 
 ## 📋 Current Active Tasks
+- **CTF 解題賽工具箱**：在公開倉庫 `sec-range-kit` 的 `rangekit/ctf/`；設計見該倉庫 ADR-0002，測試方法與踩過的坑見 `rangekit/ctf/setup/README.md`。本倉庫不再收相關工具。
 - **2026-11-24 拆分後待辦**：
   - 向 GitHub Support 申請清除含 dump 的舊 commit（舊 commit 編號仍可讀取到 dump；編號不記在此公開檔案），並決定是否通知參賽者。
   - PR-Agent AI 審查暫停中（SiliconFlow 餘額不足）；儲值後把 `.github/workflows/pr_agent.yml` 的 `false && ` 拿掉即恢復。
@@ -54,6 +55,10 @@
 ---
 
 ## ✅ Completed Decisions & Lessons Learned
+- **2026-12-24 競賽備賽模板**：
+  - `tracks/lab/_templates/competition_prep/` 提供分工檢核表、隊員備賽包、脈絡故事版 SOP 與賽後複盤範本，下屆可直接複製。範例一律用自編題。
+  - 初賽的隊伍分工、衝刺計畫與賽後複盤改放私有倉庫；筆記、速查表與自編模擬卷留在 `tracks/lab/golden_shield_sprint/`。
+  - 教訓：從落後的本地 main 搬 commit 時，改從 `origin/main` 開分支再 cherry-pick；推送前也要查分支的歷史，不只看最新版。
 - **2026-11-24 倉庫拆分與個資清除**：
   - 原 `docs/golden-shield-sprint-materials` 混裝分支拆成主題 PR：#32 金盾、#33 移除 `ctfd/`、#34 暫停 AI 審查、#35 練習與知識庫、#36 《電腦網路安全》課程教材，全數合併。
   - 公開 `main` 以 filter-branch 移除 `database/ctfd_dump_2026.sql` 與 `ctfd/database/`（437 commits 訊息、作者、日期不變），暫停 ruleset 後 force push；dump 只留在 repo 外的 `Security-LabData/ctfd-event-2026/`。
