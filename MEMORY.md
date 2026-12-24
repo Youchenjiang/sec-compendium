@@ -12,6 +12,7 @@
 ---
 
 ## 📋 Current Active Tasks
+- **CTF 解題賽工具箱**：在公開倉庫 `sec-range-kit` 的 `rangekit/ctf/`；設計見該倉庫 ADR-0002，測試方法與踩過的坑見 `rangekit/ctf/setup/README.md`。本倉庫不再收相關工具。
 - **2026-11-24 拆分後待辦**：
   - 向 GitHub Support 申請清除含 dump 的舊 commit（舊 commit 編號仍可讀取到 dump；編號不記在此公開檔案），並決定是否通知參賽者。
   - PR-Agent AI 審查暫停中（SiliconFlow 餘額不足）；儲值後把 `.github/workflows/pr_agent.yml` 的 `false && ` 拿掉即恢復。
