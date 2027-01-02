@@ -55,7 +55,7 @@
 ---
 
 ## ✅ Completed Decisions & Lessons Learned
-- **2027-01-02 SSRF / CSRF 手冊**：R11.1 範例改為驗證全部解析位址並鎖定 IP（覆寫 `http.client` 內部掛鉤）；R14.4 修正 SameSite 預設範圍。`tracks/lab/golden_shield_sprint/member_a/web/` 下同名副本未同步。`validate_playbooks.py --all` 會掃到 `node_modules` 的斷鏈而失敗。
+- **2027-01-02 SSRF / CSRF 手冊**：R11.1 範例改為驗證全部解析位址並鎖定 IP（覆寫 `http.client` 內部掛鉤）；R14.4 修正 SameSite 預設範圍。`tracks/lab/golden_shield_sprint/member_a/web/` 下同名副本要跟著同步。`validate_playbooks.py --all` 會掃到 `node_modules` 的斷鏈而失敗。
 - **2026-12-24 競賽備賽模板**：
   - `tracks/lab/_templates/competition_prep/` 提供分工檢核表、隊員備賽包、脈絡故事版 SOP 與賽後複盤範本，下屆可直接複製。範例一律用自編題。
   - 初賽的隊伍分工、衝刺計畫與賽後複盤改放私有倉庫；筆記、速查表與自編模擬卷留在 `tracks/lab/golden_shield_sprint/`。
